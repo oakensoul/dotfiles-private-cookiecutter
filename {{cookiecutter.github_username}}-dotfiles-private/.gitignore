@@ -1,0 +1,16 @@
+# Security — never track raw secrets even in a private repo
+*.key
+*.pem
+.ssh/id_*
+.aws/credentials
+.env
+*.secret
+
+# Temporary files
+*.tmp
+*.log
+*.swp
+*~
+
+# macOS
+.DS_Store

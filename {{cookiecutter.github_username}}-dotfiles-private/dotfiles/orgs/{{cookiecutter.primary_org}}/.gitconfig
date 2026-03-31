@@ -1,0 +1,3 @@
+[user]
+    name = {{ cookiecutter.git_name }}
+    email = {{ cookiecutter.git_email }}

@@ -1,0 +1,11 @@
+{
+  "github_username": "your-github-username",
+  "git_name": "Your Name",
+  "git_email": "you@example.com",
+  "primary_org": "personal",
+  "additional_orgs": "",
+  "include_devbox_presets": "no",
+  "include_canvas_config": "no",
+  "github_token_op_path": "op://Personal/GitHub Token/credential",
+  "_copy_without_render": ["*.json"]
+}

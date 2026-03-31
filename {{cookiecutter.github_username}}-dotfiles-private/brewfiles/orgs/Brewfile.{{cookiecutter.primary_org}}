@@ -1,0 +1,9 @@
+# Brewfile.{{ cookiecutter.primary_org }} — Org-specific Homebrew packages
+# This file is merged with base Brewfiles by loadout at build time.
+#
+# Add Homebrew packages specific to the {{ cookiecutter.primary_org }} org here.
+#
+# Examples:
+#
+#   brew "org-specific-cli"
+#   cask "org-specific-app"

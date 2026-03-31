@@ -1,0 +1,20 @@
+# ~/.gitconfig — Private base git configuration
+# This file is merged with the public base .gitconfig by loadout at build time.
+#
+# Use this for private git config that applies across all orgs:
+# - GPG signing configuration
+# - Private aliases
+# - Credential helpers
+#
+# Note: Per-org identity ([user] name/email) belongs in dotfiles/orgs/<org>/.gitconfig
+#
+# Examples:
+#
+#   [commit]
+#       gpgSign = true
+#
+#   [gpg]
+#       format = ssh
+#
+#   [gpg "ssh"]
+#       program = /Applications/1Password.app/Contents/MacOS/op-ssh-sign

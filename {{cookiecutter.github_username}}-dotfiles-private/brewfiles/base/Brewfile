@@ -1,0 +1,15 @@
+# Brewfile — Private base Homebrew packages
+# This file is merged with the public Brewfile.base by loadout at build time.
+#
+# Add private Homebrew packages that apply across all orgs here.
+#
+# Examples:
+#
+#   # CLI tools
+#   brew "some-private-tool"
+#
+#   # GUI applications
+#   cask "some-app"
+#
+#   # Mac App Store apps (requires `mas` CLI)
+#   mas "App Name", id: 123456789
